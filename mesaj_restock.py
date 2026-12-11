@@ -143,7 +143,7 @@ if __name__ == '__main__':
 
     # Try to import OpenAI's GPT-3 for generating recommendations
     import openai
-    openai.api_key = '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'
+    openai.api_key = ''
 
         # Function to generate a resupply recommendation message using OpenAI's API
     def generate_resupply_message(product_id, order_quantity, reorder_point, safety_stock):
@@ -229,7 +229,7 @@ def get_product_description(product_id):
 
 # Try to import OpenAI's GPT-3 for generating recommendations
 import openai
-openai.api_key = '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'
+openai.api_key = ''
 
 # Function to generate a personalized recommendation message using OpenAI's API
 def generate_personalized_message(customer_id, product_id):
@@ -258,7 +258,7 @@ except ValueError:
 if customer_id_input in top_n_recommendations:
     product_id, _ = top_n_recommendations[customer_id_input][0]
     product_description = get_product_description(product_id)
-    
+
     personalized_message = generate_personalized_message(customer_id_input, product_description)
     print(personalized_message)
     with open('enhanced_customer.txt','w') as output_file:
